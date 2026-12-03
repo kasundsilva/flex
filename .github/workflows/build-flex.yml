@@ -116,7 +116,7 @@ jobs:
         run: |
           SIGNING_KEY=$(echo "${{ secrets.KEYSTORE_BASE64 }}" | tr -d '\r\n[:space:]')
           export SIGNING_KEY
-          ./gradlew clean assembleDefaultRelease
+          ./gradlew clean assembleDefaultRelease --stacktrace
 
       - name: Prepare Release APKs
         id: prepare
