@@ -33,6 +33,10 @@ for d in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
   fi
 done
 
+# 4b. Replace adaptive launcher icon XML definitions
+mkdir -p "$ROOT_DIR/app/src/main/res/mipmap-anydpi-v26"
+cp "$BRANDING_DIR/icons/mipmap-anydpi-v26"/ic_launcher*.xml "$ROOT_DIR/app/src/main/res/mipmap-anydpi-v26/"
+
 # 5. Copy splash logo and window background
 cp "$BRANDING_DIR/icons/flex_logo.png" "$ROOT_DIR/app/src/main/res/drawable/flex_logo.png"
 cp "$BRANDING_DIR/splash_background.xml" "$ROOT_DIR/app/src/main/res/drawable/splash_background.xml"
